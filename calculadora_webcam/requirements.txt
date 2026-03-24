@@ -1,0 +1,4 @@
+tensorflow>=2.10
+tf-keras
+opencv-python>=4.7
+numpy>=1.23
